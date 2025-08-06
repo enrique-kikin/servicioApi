@@ -35,8 +35,7 @@ app.use((req, res, next) => {
 app.use(router);
 
 // Puerto
-const puerto = 3000;
-
-app.listen(puerto, () => {
-  console.log("✅ Iniciando el servidor en el puerto", puerto);
+const PORT = process.env.PORT || 8000;
+app.listen(PORT, () => {
+    console.log(`Servidor corriendo en puerto ${PORT}`);
 });
